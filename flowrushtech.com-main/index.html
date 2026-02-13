@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="description" content="Flowrush Technologies Is A Top Rated Web Development And Marketing Firm Working Globally With Inhouse Team of Professionals With Expert Level Services.">
+    <meta name="author" content="Flowrush Technologies">
+    <title>Top Rated Web Development Digital Marketing Agency - Flowrush Technologies</title>
+    <link rel="canonical" href="https://flowrushtech.com/">
+    <link rel="icon" type="image/webp" href="assets/images/favicon.webp" sizes="96x96" />
+    
+    <!--========== PRELOAD CRITICAL ASSETS ==========-->
+    <link rel="preload" as="image" href="assets/images/1.avif" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/2.avif" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/3.avif" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/4.avif" fetchpriority="high">
+    
+    <style>
+        /*-------- FLOWRUSH OFFICIAL COLOR THEME --------*/
+        :root {
+            --brand-deep-blue: #001a4d;
+            --brand-primary: #1e40af;
+            --brand-accent: #3b82f6;
+            --brand-light: #dbeafe;
+            --brand-hover: #2563eb;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --bg-soft: #f8fafc;
+            --border-light: #e2e8f0;
+            --grad-hero: radial-gradient(circle at top right, #1e40af, #001a4d);
+            --grad-primary: linear-gradient(135deg, #1e40af, #3b82f6);
+            --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.02);
+            --radius-lg: 20px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Verdana', sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-family); color: var(--text-dark); background: white; line-height: 1.5; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
+        h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -0.02em; }
+        h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+        a { text-decoration: none; }
+        img { max-width: 100%; height: auto; display: block; }
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center;
+            padding: 12px 28px; border-radius: 50px; font-weight: 600;
+            transition: all 0.25s ease; cursor: pointer; border: none; font-size: 15px;
+        }
+        .btn-primary { background: var(--grad-primary); color: white; box-shadow: 0 4px 10px rgba(37,99,235,0.2); }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); background: var(--brand-hover); }
+        .btn-secondary { background: white; color: var(--brand-deep-blue); border: 1px solid var(--border-light); }
+        .btn-secondary:hover { background: var(--bg-soft); border-color: var(--brand-primary); }
+
+        /*========== HEADER WITH BLACK LOGO ==========*/
+        .site-header {
+            position: sticky; top: 0; width: 100%; z-index: 999;
+            background: white; 
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            padding: 12px 0;
+        }
+        .header-container {
+            display: flex; align-items: center; justify-content: space-between;
+            max-width: 1400px; margin: 0 auto; padding: 0 24px;
+        }
+        .logo-area { display: flex; align-items: center; }
+        .logo-area img { 
+            height: 44px; width: auto; 
+            filter: brightness(0) invert(0);
+        }
+
+        /* main navigation */
+        .main-nav { display: flex; align-items: center; }
+        .nav-list { display: flex; align-items: center; list-style: none; margin: 0; padding: 0; gap: 8px; }
+        .nav-item { position: relative; }
+        .nav-link {
+            display: flex; align-items: center; gap: 6px;
+            padding: 10px 18px; font-size: 15px; font-weight: 600;
+            color: var(--text-dark); border-radius: 40px;
+            transition: all 0.2s;
+        }
+        .nav-link:hover { background: var(--bg-soft); color: var(--brand-primary); }
+        .nav-link i.chev {
+            width: 8px; height: 8px; border-right: 2px solid currentColor;
+            border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px);
+            transition: 0.2s;
+        }
+        .mega-menu, .dropdown-menu {
+            position: absolute; top: calc(100% + 10px); left: 0;
+            background: white; border-radius: var(--radius-md);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid var(--border-light);
+            opacity: 0; visibility: hidden; transition: 0.25s; z-index: 1000;
+        }
+        .mega-menu { width: 800px; padding: 32px; }
+        .dropdown-menu { width: 250px; padding: 16px; list-style: none; }
+        .nav-item:hover .mega-menu,
+        .nav-item:hover .dropdown-menu { opacity: 1; visibility: visible; top: 100%; }
+        .mega-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+        .mega-col h4 { 
+            font-size: 16px; color: var(--brand-deep-blue); 
+            margin-bottom: 16px; border-bottom: 2px solid var(--brand-accent);
+            padding-bottom: 8px; display: inline-block;
+        }
+        .mega-col ul { list-style: none; }
+        .mega-col li { margin-bottom: 12px; }
+        .mega-col a { color: var(--text-muted); font-size: 14px; font-weight: 500; }
+        .mega-col a:hover { color: var(--brand-primary); padding-left: 6px; }
+        .dropdown-menu li a {
+            display: flex; align-items: center; gap: 12px;
+            padding: 10px 16px; color: var(--text-dark); font-size: 14px;
+            border-radius: var(--radius-sm);
+        }
+        .dropdown-menu li a:hover { background: var(--bg-soft); color: var(--brand-primary); }
+        .header-actions { display: flex; align-items: center; gap: 20px; }
+        .mobile-trigger { display: none; flex-direction: column; gap: 6px; cursor: pointer; }
+        .mobile-trigger span { width: 26px; height: 2px; background: #1e293b; border-radius: 4px; }
+
+        @media (max-width: 1100px) {
+            .main-nav { display: none; }
+            .mobile-trigger { display: flex; }
+            .header-actions .btn { display: none; }
+        }
+
+        /*========== HERO SECTION – INSTANT LOADING (OPTIMIZED) ==========*/
+        .hero-animation {
+            position: relative; min-height: 100vh; display: flex; align-items: center;
+            background: var(--grad-hero); color: white; overflow: hidden;
+            padding: 120px 0 100px;
+        }
+        .hero-collage {
+            position: absolute; inset: 0; width: 120vw; margin-left: -10vw;
+            overflow: hidden; z-index: 1;
+            will-change: transform;
+            transform: translateZ(0);
+        }
+        .hero-overlay {
+            position: absolute; inset: 0; background: rgba(0,26,77,0.75); z-index: 2;
+        }
+        .hero-row {
+            width: 140vw; margin-left: -20vw; overflow: hidden;
+            display: flex; gap: 16px; margin-bottom: 20px;
+            will-change: transform;
+        }
+        .hero-row.track1 { transform: rotate(-4deg) translateY(-20px); }
+        .hero-row.track2 { transform: rotate(3deg) translateY(-10px); }
+        .hero-row.track3 { transform: rotate(-2deg) translateY(20px); }
+        .hero-track {
+            display: flex; gap: 16px; animation: moveLeft 60s linear infinite;
+            width: max-content;
+            will-change: transform;
+        }
+        .hero-track.right { animation: moveRight 60s linear infinite; }
+        .hero-track img {
+            width: 240px; height: 180px; object-fit: cover; border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3); border: 2px solid rgba(255,255,255,0.1);
+        }
+        @keyframes moveLeft { 
+            0% { transform: translateX(0); } 
+            100% { transform: translateX(-50%); } 
+        }
+        @keyframes moveRight { 
+            0% { transform: translateX(-50%); } 
+            100% { transform: translateX(0); } 
+        }
+
+        .hero-content {
+            position: relative; z-index: 10; max-width: 900px; margin: 0 auto; text-align: center;
+        }
+        .hero-badge {
+            display: inline-block; background: rgba(59,130,246,0.2); backdrop-filter: blur(4px);
+            border: 1px solid rgba(255,255,255,0.15); padding: 8px 22px;
+            border-radius: 50px; color: white; font-weight: 600; font-size: 14px; margin-bottom: 30px;
+        }
+        .hero-content h1 { color: white; margin-bottom: 24px; }
+        .hero-content p { color: rgba(255,255,255,0.9); font-size: 18px; max-width: 700px; margin: 0 auto 32px; }
+        .hero-btns { display: flex; gap: 20px; justify-content: center; margin-bottom: 48px; }
+        .hero-checklist {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 32px;
+            list-style: none; max-width: 800px; margin: 0 auto;
+        }
+        .hero-checklist li { display: flex; align-items: center; gap: 10px; color: white; font-size: 16px; }
+        .check-icon {
+            background: var(--brand-accent); border-radius: 50%; width: 24px; height: 24px;
+            display: inline-flex; align-items: center; justify-content: center; font-weight: bold;
+        }
+        .animate-fade-up { opacity: 0; transform: translateY(20px); animation: fadeUp 0.7s cubic-bezier(0.16,1,0.3,1) forwards; }
+        .delay-1 { animation-delay: 0.15s; }
+        .delay-2 { animation-delay: 0.3s; }
+        .delay-3 { animation-delay: 0.45s; }
+        @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+
+        /*========== REDESIGNED CONTENT SECTIONS ==========*/
+        .section-padding { padding: 80px 0; }
+        .section-padding-sm { padding: 60px 0; }
+        .section-padding-xs { padding: 40px 0; }
+        .bg-soft { background: var(--bg-soft); }
+        .section-header {
+            max-width: 900px; margin: 0 auto 40px; text-align: center;
+        }
+        .section-header h2 span { color: var(--brand-primary); }
+        .section-header .lead {
+            font-size: 18px; color: var(--text-muted); margin-top: 20px;
+            line-height: 1.7;
+        }
+
+        /* 12 Service Cards */
+        .services-grid-12 {
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px;
+        }
+        .service-card-12 {
+            background: white; border-radius: var(--radius-lg); padding: 32px 24px;
+            border: 1px solid var(--border-light); transition: all 0.3s ease;
+            display: flex; flex-direction: column;
+        }
+        .service-card-12:hover {
+            transform: translateY(-8px); 
+            background: var(--brand-hover);
+            border-color: var(--brand-hover);
+        }
+        .service-card-12:hover h3,
+        .service-card-12:hover p,
+        .service-card-12:hover .learn-more {
+            color: white;
+        }
+        .service-card-12 h3 {
+            font-size: 20px; margin-bottom: 16px; color: var(--brand-deep-blue);
+            transition: color 0.2s;
+        }
+        .service-card-12 p {
+            color: var(--text-muted); font-size: 15px; line-height: 1.6;
+            margin-bottom: 20px; flex-grow: 1;
+            transition: color 0.2s;
+        }
+        .learn-more {
+            color: var(--brand-primary); font-weight: 600; display: inline-flex;
+            align-items: center; gap: 8px; transition: gap 0.2s, color 0.2s;
+        }
+        .learn-more:hover { gap: 12px; }
+
+        /* Awards Section */
+        .awards-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .awards-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;
+        }
+        .awards-list {
+            display: flex; flex-direction: column; gap: 32px;
+        }
+        .award-item {
+            display: flex; gap: 20px; align-items: flex-start;
+        }
+        .award-icon {
+            width: 48px; height: 48px; background: var(--brand-light);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .award-icon img { width: 24px; height: 24px; }
+        .award-content h4 {
+            font-size: 18px; margin-bottom: 8px; color: var(--brand-deep-blue);
+        }
+        .award-content p {
+            color: var(--text-muted); font-size: 15px; line-height: 1.6;
+        }
+
+        /* Milestones */
+        .milestone-showcase {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+        }
+        .stats-grid-4 {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; margin-top: 30px;
+        }
+        .stat-card {
+            background: linear-gradient(145deg, #0a1e3a, #001a4d);
+            padding: 30px; border-radius: var(--radius-lg);
+            color: white; text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 35px rgba(0,26,77,0.3);
+            transition: transform 0.3s;
+        }
+        .stat-card:hover {
+            transform: translateY(-10px);
+            background: linear-gradient(145deg, #0f2a4a, #002066);
+        }
+        .stat-card h3 {
+            font-size: 44px; color: var(--brand-accent); margin-bottom: 8px;
+            text-shadow: 0 0 15px rgba(59,130,246,0.5);
+        }
+        .stat-card p { font-size: 16px; color: rgba(255,255,255,0.95); font-weight: 500; }
+
+        /* Why Choose Us Grid (Original) */
+        .why-choose-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;
+            margin-top: 20px;
+        }
+        .why-card {
+            background: white; padding: 40px 30px; border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light); transition: 0.3s;
+            text-align: left;
+        }
+        .why-card:hover {
+            box-shadow: var(--shadow-lg);
+            border-color: var(--brand-accent);
+        }
+        .why-card h4 {
+            font-size: 20px; margin-bottom: 12px; color: var(--brand-deep-blue);
+            position: relative;
+            padding-bottom: 12px;
+        }
+        .why-card h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--brand-accent);
+            border-radius: 2px;
+        }
+        .why-card p {
+            color: var(--text-muted); font-size: 15px; line-height: 1.6;
+        }
+
+        /* Industry Solutions */
+        .industry-grid {
+            display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;
+            margin-top: 30px;
+        }
+        .industry-tag {
+            background: var(--grad-primary); color: white; padding: 14px 32px;
+            border-radius: 50px; font-weight: 600; font-size: 16px;
+            box-shadow: 0 8px 20px rgba(37,99,235,0.25);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.2);
+            backdrop-filter: blur(5px);
+        }
+        .industry-tag:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(37,99,235,0.4);
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+        }
+
+        /* Technologies */
+        .tech-heading {
+            text-align: center;
+        }
+        .tech-cloud {
+            display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;
+            margin-top: 30px;
+        }
+        .tech-item {
+            background: white; padding: 12px 28px; border-radius: 50px;
+            border: 1px solid var(--border-light); font-weight: 600; color: var(--text-dark);
+            transition: 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+        .tech-item:hover {
+            background: var(--brand-primary); color: white; border-color: var(--brand-primary);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+        }
+
+        /* Welcome text block */
+        .welcome-text {
+            max-width: 1000px; margin: 0 auto; text-align: center;
+        }
+        .welcome-text p {
+            color: var(--text-muted); font-size: 16px; line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        /*========== WHY CHOOSE POSTER SECTION ==========*/
+        .why-choose-poster-section {
+            padding: 60px 0;
+            background: var(--bg-soft);
+        }
+        .poster-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+        .poster-content h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: var(--brand-deep-blue);
+        }
+        .poster-content h2 span {
+            color: var(--brand-primary);
+        }
+        .poster-image {
+            text-align: center;
+        }
+        .poster-image img {
+            max-width: 100%;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* CTA inside poster */
+        .poster-cta {
+            margin-top: 40px;
+            background: linear-gradient(135deg, #1e40af, #3b82f6);
+            color: white;
+            padding: 50px 40px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .poster-cta h2 {
+            color: white;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .poster-cta p {
+            color: rgba(255,255,255,0.9);
+            font-size: 18px;
+        }
+        .poster-cta .btn {
+            background: white;
+            color: #1e40af;
+            display: flex;
+            gap: 8px;
+            padding: 14px 32px;
+        }
+        .poster-cta .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        .poster-cta .btn-wa {
+            background: #25D366;
+            color: white;
+        }
+        .poster-cta .btn-wa:hover {
+            background: #20ba5a;
+        }
+
+        /*========== FOOTER – COMPLETELY REDESIGNED, ATTRACTIVE & MODERN ==========*/
+        .footer-new {
+            background: linear-gradient(145deg, #0a1e4a, #001a4d);
+            color: white; 
+            padding: 80px 0 40px;
+            position: relative;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .footer-new::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #60a5fa, #3b82f6);
+        }
+        .footer-grid {
+            display: grid; 
+            grid-template-columns: 2fr 1fr 1fr 1.5fr; 
+            gap: 60px;
+            margin-bottom: 50px;
+        }
+        .footer-brand {
+            position: relative;
+        }
+        .footer-brand .footer-logo {
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        .footer-brand p {
+            color: rgba(255,255,255,0.85); 
+            font-size: 15px; 
+            line-height: 1.7; 
+            margin-top: 15px;
+        }
+        .footer-social-links {
+            display: flex; 
+            gap: 15px; 
+            margin-top: 30px;
+        }
+        .footer-social-links a {
+            width: 48px; 
+            height: 48px; 
+            background: rgba(255,255,255,0.08);
+            border-radius: 16px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(5px);
+        }
+        .footer-social-links a:hover { 
+            background: white; 
+            transform: translateY(-8px);
+            border-color: transparent;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .footer-social-links a:hover img { 
+            filter: brightness(0) invert(0); 
+        }
+        .footer-social-links img { 
+            width: 22px; 
+            height: 22px; 
+            filter: brightness(0) invert(1);
+            transition: 0.3s;
+        }
+
+        .footer-links-col {
+            position: relative;
+        }
+        .footer-links-col h4, .footer-contact-col h4 {
+            font-size: 20px; 
+            margin-bottom: 35px; 
+            color: white;
+            position: relative;
+            display: inline-block;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        .footer-links-col h4::after, .footer-contact-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            width: 50px;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #60a5fa);
+            border-radius: 4px;
+        }
+        .footer-links-col ul, .contact-list {
+            list-style: none; 
+            padding: 0;
+        }
+        .footer-links-col li { 
+            margin-bottom: 18px; 
+            display: flex; 
+            align-items: center; 
+            gap: 12px;
+            transition: 0.2s;
+        }
+        .footer-links-col li:hover {
+            transform: translateX(8px);
+        }
+        .footer-links-col li img { 
+            width: 16px; 
+            height: 16px; 
+            filter: brightness(0) invert(1); 
+            opacity: 0.9; 
+        }
+        .footer-links-col a {
+            color: rgba(255,255,255,0.85); 
+            font-size: 15px; 
+            transition: 0.2s;
+            font-weight: 400;
+        }
+        .footer-links-col a:hover { 
+            color: white; 
+        }
+        .contact-list li {
+            display: flex; 
+            align-items: flex-start; 
+            gap: 16px; 
+            margin-bottom: 25px;
+            transition: 0.2s;
+        }
+        .contact-list li:hover {
+            transform: translateX(8px);
+        }
+        .footer-icon { 
+            width: 20px; 
+            height: 20px; 
+            filter: brightness(0) invert(1); 
+            opacity: 0.9;
+            margin-top: 2px;
+        }
+        .contact-list span {
+            color: rgba(255,255,255,0.85);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .contact-list a { 
+            color: rgba(255,255,255,0.85); 
+            font-size: 15px; 
+            transition: 0.2s;
+        }
+        .contact-list a:hover { 
+            color: white; 
+        }
+
+        .footer-bottom-new {
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            flex-wrap: wrap; 
+            gap: 20px;
+        }
+        .footer-info p { 
+            color: rgba(255,255,255,0.7); 
+            font-size: 14px; 
+        }
+        .footer-legal { 
+            display: flex; 
+            gap: 30px; 
+        }
+        .footer-legal a { 
+            color: rgba(255,255,255,0.7); 
+            font-size: 14px; 
+            transition: 0.2s;
+        }
+        .footer-legal a:hover { 
+            color: white; 
+        }
+
+        /*========== ORIGINAL WHATSAPP & EMAIL ICONS – OFFICIAL BRAND COLORS ==========*/
+        .floating-icon {
+            position: fixed; 
+            bottom: 30px; 
+            left: 30px;
+            width: 70px; 
+            height: 70px;
+            background: #25D366;  /* Official WhatsApp green */
+            border-radius: 50%; 
+            display: flex;
+            align-items: center; 
+            justify-content: center; 
+            z-index: 99;
+            box-shadow: 0 8px 25px rgba(37,211,102,0.4); 
+            transition: 0.3s;
+            animation: pulse-wa 2s infinite;
+        }
+        @keyframes pulse-wa {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .floating-icon:hover { 
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 35px rgba(37,211,102,0.5);
+            animation: none;
+        }
+        @keyframes pulse-email {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(30, 64, 175, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(30, 64, 175, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(30, 64, 175, 0); }
+        }
+        .email-float { 
+            left: auto; 
+            right: 30px; 
+            background: var(--brand-primary);
+            box-shadow: 0 8px 25px rgba(30,64,175,0.4);
+            animation: pulse-email 2s infinite;
+        }
+        .email-float:hover {
+            background: #2563eb;
+            transform: scale(1.1) translateY(-5px);
+            animation: none;
+        }
+        .floating-icon svg, .floating-icon img { 
+            width: 38px; 
+            height: 38px; 
+        }
+        .floating-icon a { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            width: 100%;
+            height: 100%;
+        }
+
+        .contact-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); z-index: 9999; align-items: center; justify-content: center; }
+        .contact-popup { background: white; max-width: 900px; display: flex; border-radius: 24px; padding: 40px; }
+
+        /* Responsive */
+        @media (max-width: 1100px) {
+            .services-grid-12 { grid-template-columns: repeat(3, 1fr); }
+            .why-choose-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+        }
+        @media (max-width: 991px) {
+            .services-grid-12 { grid-template-columns: repeat(2, 1fr); }
+            .awards-grid { grid-template-columns: 1fr; }
+            .milestone-showcase { grid-template-columns: 1fr; }
+            .poster-grid { grid-template-columns: 1fr; }
+            .hero-track img { width: 180px; height: 135px; }
+        }
+        @media (max-width: 767px) {
+            .services-grid-12 { grid-template-columns: 1fr; }
+            .why-choose-grid { grid-template-columns: 1fr; }
+            .stats-grid-4 { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .hero-track img { width: 140px; height: 105px; }
+            .hero-checklist { flex-direction: column; align-items: center; gap: 16px; }
+            .poster-cta { flex-direction: column; text-align: center; }
+            .cta-box { flex-direction: column; text-align: center; }
+            .footer-bottom-new { flex-direction: column; text-align: center; }
+            .footer-legal { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <!--========== HEADER WITH BLACK LOGO ==========-->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html">
+                    <img src="assets/images/flowrush-header-logo-1.webp" alt="Flowrush" width="157" height="47" style="filter: brightness(0) invert(0);">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">HOME</a></li>
+                    <!-- DEVELOPMENT SERVICES MEGA -->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">DEVELOPMENT SERVICES <i class="chev"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-col">
+                                    <h4>Web & E‑commerce</h4>
+                                    <ul>
+                                        <li><a href="services/website-design-and-development-company.html">Website Development Services</a></li>
+                                        <li><a href="#">E-commerce Services</a></li>
+                                        <li><a href="#">Web Design Services</a></li>
+                                        <li><a href="#">Website SEO Optimization Services</a></li>
+                                        <li><a href="#">Domain & Hosting Management</a></li>
+                                        <li><a href="#">Website Maintenance Services</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-col">
+                                    <h4>App & Cloud</h4>
+                                    <ul>
+                                        <li><a href="services/best-app-development-company.html">App Development Services</a></li>
+                                        <li><a href="services/cloud-integration-services.html">Cloud Consulting</a></li>
+                                        <li><a href="services/artificial-intelligence-integration-services.html">AI Integration</a></li>
+                                        <li><a href="#">Software Development</a></li>
+                                        <li><a href="#">White Label Web</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-col">
+                                    <h4>More Solutions</h4>
+                                    <ul>
+                                        <li><a href="#">Staff Augmentation</a></li>
+                                        <li><a href="#">ERP/CRM</a></li>
+                                        <li><a href="#">API Integration</a></li>
+                                        <li><a href="our-portfolio.html">Portfolio</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <!-- DIGITAL MARKETING MEGA -->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">DIGITAL MARKETING <i class="chev"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-col">
+                                    <h4>Ads & PPC</h4>
+                                    <ul>
+                                        <li><a href="#">Google Ad Services</a></li>
+                                        <li><a href="#">Meta Ad Services</a></li>
+                                        <li><a href="#">LinkedIn Marketing Services</a></li>
+                                        <li><a href="#">WhatsApp Marketing Services</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-col">
+                                    <h4>Content & SEO</h4>
+                                    <ul>
+                                        <li><a href="#">Content Development Services</a></li>
+                                        <li><a href="#">Videography & Video Editing</a></li>
+                                        <li><a href="#">SEO Services</a></li>
+                                        <li><a href="#">Email Marketing Services</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-col">
+                                    <h4>Strategy</h4>
+                                    <ul>
+                                        <li><a href="#">Branding & Packaging</a></li>
+                                        <li><a href="#">Lead Generation</a></li>
+                                        <li><a href="#">Marketing Automation</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="about-us.html" class="nav-link">ABOUT US</a></li>
+                    <li class="nav-item"><a href="contact-us.html" class="nav-link">CONTACT US</a></li>
+                    <!-- RESOURCES DROPDOWN -->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">RESOURCES <i class="chev"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="careers.html"><img src="assets/images/circle-dot-regular.svg" width="16" alt=""> Career</a></li>
+                            <li><a href="our-team.html"><img src="assets/images/circle-dot-regular.svg" width="16" alt=""> Our Team</a></li>
+                            <li><a href="our-portfolio.html"><img src="assets/images/circle-dot-regular.svg" width="16" alt=""> Portfolio</a></li>
+                            <li><a href="testimonial.html"><img src="assets/images/star-solid.svg" width="16" alt=""> Testimonials</a></li>
+                            <li><a href="pricing.html"><img src="assets/images/circle-check-solid.svg" width="16" alt=""> Pricing</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="opencontactPopup()">Get Quote</button>
+                <div class="mobile-trigger" id="mobileTrigger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--========== HERO SECTION – OPTIMIZED FOR INSTANT LOADING ==========-->
+    <section class="hero-animation">
+        <div class="hero-collage">
+            <div class="hero-row track1">
+                <div class="hero-track">
+                    <img src="assets/images/1.avif" alt="Flowrush team" fetchpriority="high"><img src="assets/images/2.avif" alt="Flowrush team" fetchpriority="high"><img src="assets/images/3.avif" alt="Flowrush team" fetchpriority="high"><img src="assets/images/4.avif" alt="Flowrush team" fetchpriority="high"><img src="assets/images/13.avif" alt="Flowrush team"><img src="assets/images/14.avif" alt="Flowrush team">
+                    <img src="assets/images/1.avif" alt="Flowrush team"><img src="assets/images/2.avif" alt="Flowrush team"><img src="assets/images/3.avif" alt="Flowrush team"><img src="assets/images/4.avif" alt="Flowrush team">
+                </div>
+            </div>
+            <div class="hero-row track2">
+                <div class="hero-track right">
+                    <img src="assets/images/5.avif" alt="Flowrush team"><img src="assets/images/6.avif" alt="Flowrush team"><img src="assets/images/7.avif" alt="Flowrush team"><img src="assets/images/8.avif" alt="Flowrush team"><img src="assets/images/15.avif" alt="Flowrush team"><img src="assets/images/16.avif" alt="Flowrush team">
+                    <img src="assets/images/5.avif" alt="Flowrush team"><img src="assets/images/6.avif" alt="Flowrush team"><img src="assets/images/7.avif" alt="Flowrush team">
+                </div>
+            </div>
+            <div class="hero-row track3">
+                <div class="hero-track">
+                    <img src="assets/images/9.avif" alt="Flowrush team"><img src="assets/images/10.avif" alt="Flowrush team"><img src="assets/images/11.avif" alt="Flowrush team"><img src="assets/images/12.avif" alt="Flowrush team"><img src="assets/images/17.avif" alt="Flowrush team"><img src="assets/images/18.avif" alt="Flowrush team">
+                    <img src="assets/images/9.avif" alt="Flowrush team"><img src="assets/images/10.avif" alt="Flowrush team">
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container" style="position: relative; z-index: 20;">
+            <div class="hero-content">
+                <span class="hero-badge animate-fade-up">#1 Digital Partner in India</span>
+                <h1 class="animate-fade-up delay-1">Top Rated Web Development & Digital Marketing Agency</h1>
+                <p class="animate-fade-up delay-2">We Are A Bespoke Web Development And Marketing Agency Catering To Niche Brands And Global Agencies As A B2B Partner, Delivering Seamless Digital Growth And Peace of Mind Through Technology-Driven Services.</p>
+                <div class="hero-btns animate-fade-up delay-3">
+                    <button class="btn btn-primary" onclick="opencontactPopup()">Get a Free Quote</button>
+                    <a href="services.html" class="btn btn-secondary">Explore Services</a>
+                </div>
+                <ul class="hero-checklist animate-fade-up delay-3">
+                    <li><span class="check-icon">✓</span> 10+ Years of Expertise</li>
+                    <li><span class="check-icon">✓</span> 70+ In-House Core Team</li>
+                    <li><span class="check-icon">✓</span> 2000+ Success Stories</li>
+                    <li><span class="check-icon">✓</span> 4.9/5 Google Rated</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!--========== OUR CUSTOM CORE SERVICES – 12 CARDS ==========-->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span>Custom Core Services</span> Offered</h2>
+                <p class="lead">Technology is most powerful when it’s friendly and effective. We combine over a decade of expertise with a dedicated in-house team to deliver end-to-end solutions—ranging from AI-driven automation and cloud consulting to white-label development—designed to make your business smarter, faster, and truly future-ready</p>
+            </div>
+            <div class="services-grid-12">
+                <div class="service-card-12"><h3>Website Development Services</h3><p>We Build High-Performance, Responsive, And SEO-Optimized Websites That Serve As Powerful Growth Engines. From Corporate Sites To Complex E-Commerce Platforms, Our Code Is Clean, Secure, And Built To Scale.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Branding and Packaging Services</h3><p>Define Your Identity With Award-Winning Design. We Craft Cohesive Visual Stories, Including Logos, Typography, And Premium Packaging, That Resonate With Your Audience And Make Your Brand Unforgettable.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Cloud Consulting Services</h3><p>Modernize Your Infrastructure With Secure, Scalable Cloud Solutions. We Help You Navigate AWS, Azure, And Google Cloud To Optimize Costs, Improve Security, And Ensure 99.9% Uptime For Your Operations.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Lead Generation Services</h3><p>Fuel Your Sales Pipeline With High-Quality, Qualified Leads. We Use Data-Driven Inbound And Outbound Strategies To Connect Your Business With Decision-Makers Who Are Ready To Convert.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>App Development Services</h3><p>Transform Your Ideas Into Intuitive Mobile Experiences. We Specialize In Native (iOS/Android) And Cross-Platform App Development, Focusing On Seamless UI/UX And Robust Back-End Functionality.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Software Development Services</h3><p>Solve Complex Business Challenges With Custom Software Solutions. Whether It's An ERP, CRM, Or Specialized Enterprise Tool, We Build Tailored Software That Automates Workflows And Increases Efficiency.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Artificial Intelligence Services</h3><p>Future-Proof Your Business With AI Integration. From Intelligent Chatbots And Predictive Analytics To Automated Content Generation, We Leverage Machine Learning To Give You A Competitive Edge.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Paid Ads Services</h3><p>Achieve Instant Visibility And Measurable ROI. Our Experts Manage High-Converting Google Ads, Meta Ads, And LinkedIn Campaigns, Optimizing Every Cent Of Your Budget For Maximum Lead Acquisition.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Digital Marketing Services</h3><p>Grow Your Online Presence With A 360-Degree Marketing Approach. We Combine Content, Social Media, And Email Marketing To Engage Your Audience And Build Long-Term Brand Authority.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>Staff Augmentation Services</h3><p>Scale Your Team Instantly With Top-Tier Technical Talent. We Provide Dedicated Developers And Designers Who Integrate Seamlessly With Your In-House Team To Help You Meet Tight Project Deadlines.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>White Label Web Development Services</h3><p>Expand Your Agency’s Capabilities Without The Overhead. We Act As Your Invisible Back-Office, Delivering High-Quality Web Projects Under Your Brand Name With Complete Confidentiality.</p><a href="#" class="learn-more">Learn More →</a></div>
+                <div class="service-card-12"><h3>SEO Services</h3><p>Dominate The Search Results And Drive Organic Traffic. Our Comprehensive SEO Strategies Include Technical Audits, Keyword Research, And High-Authority Link Building To Keep You At The Top Of Google.</p><a href="#" class="learn-more">Learn More →</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!--========== AWARDS & RECOGNITIONS ==========-->
+    <section class="section-padding bg-soft">
+        <div class="container">
+            <div class="awards-heading">
+                <h2><span style="color: var(--brand-primary);">Awards & Recognitions</span></h2>
+            </div>
+            <div class="awards-grid">
+                <div class="awards-list">
+                    <div class="award-item">
+                        <div class="award-icon"><img src="assets/images/star-solid.svg" alt="star"></div>
+                        <div class="award-content">
+                            <h4>Decade Long Expertise In Development</h4>
+                            <p>With 10+ years of hardcore experience, our in-house team of 70+ developers, designers, and engineers consistently delivers high-quality software, websites, and mobile apps built for performance, scalability, and real-world business impact.</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-icon"><img src="assets/images/star-solid.svg" alt="star"></div>
+                        <div class="award-content">
+                            <h4>Premium Quality Assurance And 24x7 Support</h4>
+                            <p>Every project goes through strict quality checks, dedicated monitoring, and round-the-clock support to ensure flawless delivery, quick issue resolution, and a smooth development experience for our clients worldwide.</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-icon"><img src="assets/images/star-solid.svg" alt="star"></div>
+                        <div class="award-content">
+                            <h4>Enterprise Grade Cloud And Security Infrastructure</h4>
+                            <p>Our expertise spans Web Development, App Development, Digital Marketing, and Lead Generation.</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-icon"><img src="assets/images/star-solid.svg" alt="star"></div>
+                        <div class="award-content">
+                            <h4>Award Winning Team With Proven Global Trust</h4>
+                            <p>Flowrush is consistently recognized and awarded for innovation and reliability. Our long-term client relationships and global project success showcase the trust, credibility, and excellence we bring to every project.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <img src="assets/images/collage.webp" alt="FlowRush collageCollage" style="max-width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--========== OUR GREATEST MILESTONES ==========-->
+    <section class="section-padding">
+        <div class="container">
+            <div class="milestone-showcase">
+                <div>
+                    <h2>Our Greatest <span style="color: var(--brand-primary);">Milestones</span></h2>
+                    <p style="font-size: 18px; color: var(--text-muted); margin: 30px 0 20px;">With Over 2000+ Projects Delivered And A 99% Client Retention Rate, Flowrush Has Earned The Trust Of Businesses Worldwide. Our Commitment To Quality, Transparent Process, And Reliable Support Makes Clients Choose Us Again And Again.</p>
+                    <div class="stats-grid-4">
+                        <div class="stat-card"><h3>99.99%</h3><p>Client Retention</p></div>
+                        <div class="stat-card"><h3>2000+</h3><p>Projects Completed</p></div>
+                        <div class="stat-card"><h3>10+</h3><p>Years of Experience</p></div>
+                        <div class="stat-card"><h3>70+</h3><p>Inhouse Core Team</p></div>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <img src="assets/images/flowrushlogo.webp" alt="flowrush logo" style="max-width: 100%; border-radius: 20px; box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--========== WHY CHOOSE POSTER SECTION ==========-->
+    <section class="why-choose-poster-section">
+        <div class="container">
+            <div class="poster-grid">
+                <div class="poster-content">
+                    <h2>Why Choose <span>Flowrush Technologies</span> As Your Digital Partner</h2>
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <div style="display: flex; gap: 15px; align-items: flex-start;">
+                            <div style="width: 30px; height: 30px; background: var(--brand-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+                            <div><strong>10+ Years Of Experience</strong><br>A Decade of Building Reliable Digital Solutions Across Industries.</div>
+                        </div>
+                        <div style="display: flex; gap: 15px; align-items: flex-start;">
+                            <div style="width: 30px; height: 30px; background: var(--brand-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+                            <div><strong>White Label Specialists</strong><br>Trusted By Global Agencies For Seamless Web And App Development.</div>
+                        </div>
+                        <div style="display: flex; gap: 15px; align-items: flex-start;">
+                            <div style="width: 30px; height: 30px; background: var(--brand-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+                            <div><strong>Client-Focused Approach</strong><br>Every Project Managed With Honesty, Clarity, And Commitment.</div>
+                        </div>
+                        <div style="display: flex; gap: 15px; align-items: flex-start;">
+                            <div style="width: 30px; height: 30px; background: var(--brand-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+                            <div><strong>Expert In-House Team</strong><br>Skilled Professionals Delivering Quality Work With Consistency.</div>
+                        </div>
+                        <div style="display: flex; gap: 15px; align-items: flex-start;">
+                            <div style="width: 30px; height: 30px; background: var(--brand-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+                            <div><strong>Complete Tech Solutions</strong><br>From Websites To Apps, Cloud, And Marketing — All Under One Roof.</div>
+                        </div>
+                        <div style="display: flex; gap: 15px; align-items: flex-start;">
+                            <div style="width: 30px; height: 30px; background: var(--brand-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+                            <div><strong>24/7 Dedicated Support</strong><br>Always Available To Assist You, Anytime You Need Us.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="poster-image">
+                    <img src="assets/images/collage-3.webp" alt="FlowRush collage-3" style="max-width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+            
+            <!-- CTA SECTION – INSIDE POSTER -->
+            <div class="poster-cta">
+                <div>
+                    <h2>Choose The Best Digital Partner For Your Enterprise Or Business.</h2>
+                    <p>We Are Just A Click Away</p>
+                </div>
+                <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                    <a href="tel:+919116663930" class="btn"><img src="assets/images/phone-solid.svg" width="18"> Call Us</a>
+                    <a href="https://wa.me/919116663930" class="btn btn-wa" style="background: #25D366; color: white;"><img src="assets/images/whatsapp-brands-solid.svg" width="18"> WhatsApp Us</a>
+                    <a href="mailto:info@flowrushtech.com" class="btn"><img src="assets/images/envelope-solid.svg" width="18"> Email Us</a>
+                </div>
+            </div>
+            <p style="color: var(--text-muted); text-align: center; margin-top: 20px; font-size: 14px;">*Your information will be safe with us</p>
+        </div>
+    </section>
+
+    <!--========== WELCOME TO FLOWRUSH TECHNOLOGIES ==========-->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Welcome To <span>Flowrush Technologies</span></h2>
+            </div>
+            <div class="welcome-text">
+                <p>Flowrush Technologies Is A Global Web Development And IT Solutions Company Focused On Helping Businesses Build Strong, Scalable, And High-Performing Digital Foundations. We Work With Startups, Growing Companies, And Established Brands Across Multiple Countries, Delivering Technology Solutions That Are Practical, Reliable, And Built For Long-Term Success. Our Approach Goes Beyond Just Creating Websites Or Applications — We Take The Time To Understand Business Goals, Target Audiences, Industry Challenges, And Growth Opportunities Before We Begin Any Project. This Allows Us To Deliver Digital Products That Are Not Only Visually Impressive But Also Functional, Secure, And Optimized For Performance And Conversions. With Experience Across Diverse Global Markets, Flowrush Technologies Brings A Balanced Mix Of Strategic Thinking, Technical Expertise, And Clear Communication To Every Engagement. Our Clients Choose Us Because We Offer Fair And Transparent Pricing, Well-Defined Processes, And A Strong Commitment To Quality At Every Stage Of Development. Whether You Are Launching A New Brand, Expanding Your Digital Presence, Or Modernizing Existing Systems, We Act As A Reliable Technology Partner That Aligns With Your Vision And Works Alongside Your Team To Achieve Measurable Results.</p>
+                <p>At Flowrush Technologies, We Offer A Complete Range Of Web Development, App Development, E-Commerce, And Digital Growth Services Designed To Support Businesses At Every Stage. Our Website Development Services Focus On Building Fast, Responsive, And SEO-Optimized Websites Using Modern Technologies Such As HTML, CSS, JavaScript, PHP, WordPress, Webflow, Framer, And Next-Generation Frameworks. For Businesses Looking To Sell Online, We Build Scalable E-Commerce Platforms Using Shopify, WooCommerce, And Custom Commerce Solutions That Are Designed For Speed, Security, And A Seamless User Experience. Our Mobile App Development Team Creates High-Performance Android And iOS Applications With Clean UI UX, Strong Backend Architecture, And Smooth Integrations. In Addition, We Provide White Label Development Services For Agencies Worldwide, Allowing Them To Scale Their Offerings Without Compromising Confidentiality Or Quality. Our Digital Marketing Services Include Search Engine Optimization, Performance Marketing, Branding, And Conversion Optimization — All Focused On Driving Sustainable Growth Rather Than Short-Term Results. From Custom Web Applications And Cloud Integrations To AI-Powered Automation Solutions, Every Service We Offer Is Built Around Solving Real Business Problems With Technology That Works Reliably In The Real World.</p>
+                <p>What Truly Sets Flowrush Technologies Apart Is Our People, Our Culture, And Our Commitment To Long-Term Partnerships. We Are Powered By A Team Of More Than 70 Core Professionals Along With A Strong Global Remote Workforce, Including Web Developers, App Developers, Full Stack Engineers, AI Specialists, DevOps Experts, SEO Strategists, Performance Marketers, Designers, And Content Specialists. Our Work Culture Is Structured, Positive, And Growth-Oriented, With A Strong Emphasis On Training, Accountability, And Continuous Learning. Every Team Member Is Carefully Onboarded And Trained Before Working On Client Projects, Ensuring Consistency, Professionalism, And High Standards Across All Deliverables. We Believe In Clear Communication, Honest Timelines, And Delivering Exactly What We Commit To — No Hidden Costs, No Overpromising, And No Shortcuts. Many Of Our Clients Continue Working With Us For Years Because They Trust Us Not Just As A Service Provider, But As A Long-Term Digital Partner Invested In Their Success. At Flowrush Technologies, Our Goal Is Simple — To Help Businesses Across The Globe Build Digital Products That Perform, Scale, And Stand The Test Of Time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!--========== OUR INDUSTRY WISE SOLUTIONS ==========-->
+    <section class="section-padding bg-soft">
+        <div class="container text-center">
+            <h2><span style="color: var(--brand-primary);">Our Industry</span> wise Solutions</h2>
+            <div class="industry-grid">
+                <span class="industry-tag">Real Estate</span><span class="industry-tag">Tour & Travels</span><span class="industry-tag">Education</span><span class="industry-tag">Transport</span>
+                <span class="industry-tag">Events</span><span class="industry-tag">E-Commerce</span><span class="industry-tag">Game</span><span class="industry-tag">Healthcare</span>
+                <span class="industry-tag">Finance</span><span class="industry-tag">Restaurant</span><span class="industry-tag">On-Demand</span><span class="industry-tag">Grocery</span>
+                <span class="industry-tag">Jewellery</span><span class="industry-tag">Automobile</span><span class="industry-tag">Fitness Center</span><span class="industry-tag">Entertainment</span>
+            </div>
+        </div>
+    </section>
+
+    <!--========== TECHNOLOGIES WE USE ==========-->
+    <section class="section-padding">
+        <div class="container text-center">
+            <div class="tech-heading">
+                <h2><span style="color: var(--brand-primary);">Technologies</span> We Use</h2>
+            </div>
+            <div class="tech-cloud">
+                <span class="tech-item">HTML5</span><span class="tech-item">CSS3</span><span class="tech-item">JavaScript (ES6+)</span><span class="tech-item">React.js</span><span class="tech-item">Next.js</span>
+                <span class="tech-item">Vue.js</span><span class="tech-item">Tailwind CSS</span><span class="tech-item">Bootstrap</span><span class="tech-item">Node.js</span><span class="tech-item">Express.js</span>
+                <span class="tech-item">PHP</span><span class="tech-item">Laravel</span><span class="tech-item">Python (Django / Flask)</span><span class="tech-item">WordPress</span><span class="tech-item">WooCommerce</span>
+                <span class="tech-item">Shopify</span><span class="tech-item">Headless CMS (Strapi / Sanity)</span><span class="tech-item">MySQL</span><span class="tech-item">MongoDB</span><span class="tech-item">AWS / Cloud Hosting</span>
+                <span class="tech-item">REST APIs & GraphQL</span><span class="tech-item">Webflow</span><span class="tech-item">Firebase</span><span class="tech-item">Git & GitHub</span><span class="tech-item">Vercel / Netlify</span>
+                <span class="tech-item">Google Analytics 4 (GA4)</span><span class="tech-item">Google Search Console</span><span class="tech-item">Ahrefs</span><span class="tech-item">SEMrush</span><span class="tech-item">Screaming Frog SEO Spider</span>
+            </div>
+        </div>
+    </section>
+
+    <!--========== FOOTER – COMPLETELY REDESIGNED, ATTRACTIVE & MODERN ==========-->
+    <footer class="footer-new">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/images/flowrush-technologies-logo-bg-less-white.webp" alt="Flowrush Logo" width="220" style="filter: brightness(0) invert(1);">
+                    </a>
+                    <p>Flowrush Technologies Is A Global Tech Company Providing Web Development, App Development, Digital Marketing, Performance Marketing, And Related Services Focused On Business And Enterprise Growth. With Presence Across Multiple Countries, We Help Brands Drive Digital Adoption, Build Scalable Digital Systems, And Achieve Measurable Growth.</p>
+                    <div class="footer-social-links">
+                        <a href="https://www.linkedin.com/company/flowrushofficial" target="_blank" aria-label="LinkedIn"><img src="assets/images/linkedin-in-brands-solid.svg" alt="Flowrush Technologies LinkedIn Profile"></a>
+                        <a href="https://www.facebook.com/flowrushtech/" target="_blank" aria-label="Facebook"><img src="assets/images/facebook-brands-solid.svg" alt="Flowrush Technologies Facebook Page"></a>
+                        <a href="https://www.instagram.com/flowrushtechnologies" target="_blank" aria-label="Instagram"><img src="assets/images/instagram-brands-solid.svg" alt="Flowrush Technologies Instagram"></a>
+                        <a href="https://www.youtube.com/@Flowrushofficial" target="_blank" aria-label="YouTube"><img src="assets/images/youtube-brands-solid.svg" alt="Flowrush Technologies YouTube Channel"></a>
+                        <a href="https://x.com/Flowrush_Techno" target="_blank" aria-label="X (Twitter)"><img src="assets/images/x-twitter-brands-solid.svg" alt="Flowrush Technologies on X (Twitter)"></a>
+                        <a href="https://in.pinterest.com/flowrushtechnologies/" target="_blank" aria-label="Pinterest"><img src="assets/images/pinterest-brands-solid.svg" alt="Flowrush Technologies on Pinterest"></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="index.html">Home</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="about-us.html">About Us</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="careers.html">Careers</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="contact-us.html">Contact Us</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="our-team.html">Our Team</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="our-portfolio.html">Our Portfolio</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="testimonial.html">Testimonial</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Column -->
+                <div class="footer-links-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="services/website-design-and-development-company.html">Web Development</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="services/best-app-development-company.html">App Development</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="services/cloud-integration-services.html">Cloud Consulting</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="services/artificial-intelligence-integration-services.html">AI Integration</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="services/full-digital-marketing-services.html">Digital Marketing</a></li>
+                        <li><img src="assets/images/angle-right-solid.svg" width="16" alt=""><a href="services/global-white-label-website-development-services.html">White Label</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="footer-contact-col">
+                    <h4>Get in Touch</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <img src="assets/images/flag-for-flag-india-svgrepo-com.svg" alt="India" class="footer-icon" style="width: 24px;">
+                            <span><b>Jaipur</b>: C-72, Savarkar Marg, Tilak Nagar, 302004</span>
+                        </li>
+                        <li>
+                            <img src="assets/images/flag-for-flag-canada-svgrepo-com.svg" alt="Canada" class="footer-icon" style="width: 24px;">
+                            <span><b>Canada</b>: Vaughan Mills, 1 Bass Pro Mills Dr, Vaughan, ON L4K 5W4</span>
+                        </li>
+                        <li>
+                            <img src="assets/images/flag-for-flag-india-svgrepo-com.svg" alt="India" class="footer-icon" style="width: 24px;">
+                            <span><b>Gurugram</b>: 11, Moulsari Avenue, DLF Phase 3, 122002</span>
+                        </li>
+                        <li>
+                            <img src="assets/images/envelope-solid.svg" alt="Email" class="footer-icon">
+                            <a href="mailto:info@flowrushtech.com">info@flowrushtech.com</a>
+                        </li>
+                        <li>
+                            <img src="assets/images/phone-solid.svg" alt="Phone" class="footer-icon">
+                            <a href="tel:+919116663930">+91 91166 63930</a>
+                        </li>
+                        <li>
+                            <img src="assets/images/whatsapp-brands-solid.svg" alt="WhatsApp" class="footer-icon">
+                            <a href="https://wa.me/919116663930">Connect on WhatsApp</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-new">
+                <div class="footer-info">
+                    <p>&copy; 2026 Flowrush Technologies | Powered by Zencore Marketing LLP. All Rights Reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="cookies-and-privacy-policy.html">Privacy</a>
+                    <a href="term-of-use.html">Terms</a>
+                    <a href="refund-cancellation-policy.html">Refund</a>
+                    <a href="disclaimer.html">Disclaimer</a>
+                    <a href="sitemap.xml">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!--========== FLOATING WHATSAPP & EMAIL – ORIGINAL OFFICIAL ICONS ==========-->
+    <div class="floating-icon">
+        <a href="https://wa.me/919116663930" target="_blank" aria-label="Chat on WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="white" width="38" height="38">
+                <path d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/>
+            </svg>
+        </a>
+    </div>
+    <div class="floating-icon email-float">
+        <a href="mailto:info@flowrushtech.com" aria-label="Send Email">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="white" width="38" height="38">
+                <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!--========== FLATICON ATTRIBUTION – WHATSAPP ICON CREDIT ==========-->
+    <div style="position: fixed; bottom: 110px; left: 30px; background: rgba(0,0,0,0.7); color: white; padding: 8px 16px; border-radius: 50px; font-size: 12px; z-index: 98; backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; gap: 8px;">
+        <span>📱</span>
+        <a href="assets/images/icons8-whatsapp-48.png" title="whatsapp icons" target="_blank" rel="noopener" style="color: white; text-decoration: underline; text-underline-offset: 3px;"></a>
+    </div>
+
+    <!--========== POPUP ==========-->
+    <div class="contact-overlay" id="contactPopup">
+        <div class="contact-popup" style="position: relative;">
+            <span style="position: absolute; top: 15px; right: 25px; font-size: 40px; cursor: pointer;" onclick="closecontactPopup()">×</span>
+            <div style="display: flex; gap: 40px; flex-wrap: wrap;">
+                <div><img src="assets/images/flowrush-technologies-logo-bg-less-white.webp" width="200" alt=""><p style="margin-top: 20px; max-width: 250px;">Choose The Best Digital Partner. We are just a click away.</p></div>
+                <div><h3 style="color: var(--brand-primary);">Connect With Us</h3>
+                    <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 20px;">
+                        <a href="tel:+919116663930" style="display: flex; gap: 12px;"><img src="assets/images/phone-solid.svg" width="20"> Call Us</a>
+                        <a href="https://wa.me/919116663930" style="display: flex; gap: 12px;"><img src="assets/images/whatsapp-brands-solid.svg" width="20"> WhatsApp</a>
+                        <a href="mailto:info@flowrushtech.com" style="display: flex; gap: 12px;"><img src="assets/images/envelope-solid.svg" width="20"> Email Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function opencontactPopup() { document.getElementById('contactPopup').style.display = 'flex'; }
+        function closecontactPopup() { document.getElementById('contactPopup').style.display = 'none'; }
+        window.onclick = function(e) { if (e.target == document.getElementById('contactPopup')) closecontactPopup(); }
+        document.getElementById('mobileTrigger')?.addEventListener('click', function() { alert('Mobile menu toggle'); });
+        
+        // Optimize animations - pause when not visible
+        document.addEventListener('visibilitychange', function() {
+            if (document.hidden) {
+                document.querySelectorAll('.hero-track').forEach(el => {
+                    el.style.animationPlayState = 'paused';
+                });
+            } else {
+                document.querySelectorAll('.hero-track').forEach(el => {
+                    el.style.animationPlayState = 'running';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
